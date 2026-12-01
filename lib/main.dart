@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'core/locale/locale_controller.dart';
 import 'core/theme/app_theme.dart';
 import 'l10n/app_localizations.dart';
-import 'screens/home/home_screen.dart';
+import 'screens/splash/splash_screen.dart';
 
 void main() {
   runApp(const AmtalakApp());
@@ -37,7 +37,7 @@ class _AmtalakAppState extends State<AmtalakApp> {
           textDirection: _locale.languageCode == 'ar' ? TextDirection.rtl : TextDirection.ltr,
           child: child!,
         ),
-        home: const HomeScreen(),
+        home: const SplashScreen(),
       ),
     );
   }

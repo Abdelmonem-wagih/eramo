@@ -1,6 +1,5 @@
 import '../core/locale/bilingual.dart';
 
-/// "Search by city" card: name, representative image and live counts.
 class CitySummary {
   const CitySummary({
     required this.id,

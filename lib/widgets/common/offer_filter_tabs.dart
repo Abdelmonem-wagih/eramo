@@ -5,7 +5,6 @@ import '../../core/theme/app_text_styles.dart';
 import '../../l10n/app_localizations.dart';
 import '../../models/listing_enums.dart';
 
-/// Filter value: null means "الكل" (all).
 class OfferFilterTabs extends StatelessWidget {
   const OfferFilterTabs({
     super.key,

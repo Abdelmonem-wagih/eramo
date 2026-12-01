@@ -2,8 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../../core/theme/app_text_styles.dart';
 
-/// Small round broker/agency badge — a deterministic color per set of
-/// initials so the same broker always reads the same color across cards.
 class BrokerAvatar extends StatelessWidget {
   const BrokerAvatar({super.key, required this.initials, this.size = 20});
 

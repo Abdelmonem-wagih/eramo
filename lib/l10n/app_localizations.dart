@@ -194,6 +194,12 @@ abstract class AppLocalizations {
   /// **'عقاراتي المفضلة'**
   String get menuFavorites;
 
+  /// No description provided for @menuAddProperty.
+  ///
+  /// In ar, this message translates to:
+  /// **'أضف عقارك'**
+  String get menuAddProperty;
+
   /// No description provided for @menuPackages.
   ///
   /// In ar, this message translates to:

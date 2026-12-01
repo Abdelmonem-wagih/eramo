@@ -2,8 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../../l10n/app_localizations.dart';
 
-/// Horizontally-scrolling row of cards with consistent edge padding and
-/// inter-card spacing, used by every "latest X" section on the home feed.
 class HorizontalCardList extends StatelessWidget {
   const HorizontalCardList({
     super.key,

@@ -60,6 +60,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get menuFavorites => 'عقاراتي المفضلة';
 
   @override
+  String get menuAddProperty => 'أضف عقارك';
+
+  @override
   String get menuPackages => 'شراء باقات';
 
   @override

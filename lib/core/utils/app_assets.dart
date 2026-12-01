@@ -11,4 +11,16 @@ class AppImages {
   static const String menu = 'assets/menu.png';
   static const String notification =
       'assets/notification.png';
+
+  // Side menu icons (assets/menu/) — SVGs, render with SvgPicture.asset.
+  static const String menuFavorite = 'assets/menu/favorite.svg';
+  static const String menuNotification = 'assets/menu/notification.svg';
+  static const String menuMessages = 'assets/menu/messages.svg';
+  static const String menuAddBuilding = 'assets/menu/add_building.svg';
+  static const String menuPurchasePackages = 'assets/menu/purchase_packages.svg';
+  static const String menuLatestProjects = 'assets/menu/latest_projects.svg';
+  static const String menuHelp = 'assets/menu/help.svg';
+  static const String menuCallCenter = 'assets/menu/call_center.svg';
+  static const String menuJoin = 'assets/menu/join.svg';
+  static const String menuLogout = 'assets/menu/logout.svg';
 }

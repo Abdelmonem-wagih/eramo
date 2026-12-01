@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/svg.dart';
 
 import '../../core/locale/bilingual.dart';
 import '../../core/locale/locale_controller.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_text_styles.dart';
+import '../../core/utils/app_assets.dart';
 import '../../data/fake_data.dart';
 import '../../l10n/app_localizations.dart';
 import '../common/app_network_image.dart';
@@ -17,15 +19,16 @@ class HomeDrawer extends StatelessWidget {
   static const _profileName = (ar: 'عبدالله محمد', en: 'Abdullah Mohamed');
   static const _profileCityId = 'city-cairo';
 
-  List<({IconData icon, String label, int? badge})> _items(AppLocalizations t) => [
-        (icon: Icons.favorite_rounded, label: t.menuFavorites, badge: null),
-        (icon: Icons.notifications_rounded, label: t.notificationsTitle, badge: 2),
-        (icon: Icons.chat_bubble_rounded, label: t.messagesTitle, badge: 5),
-        (icon: Icons.workspace_premium_rounded, label: t.menuPackages, badge: null),
-        (icon: Icons.apartment_rounded, label: t.menuLatestProjects, badge: null),
-        (icon: Icons.help_rounded, label: t.menuHelpCenter, badge: null),
-        (icon: Icons.support_agent_rounded, label: t.menuCustomerService, badge: null),
-        (icon: Icons.person_add_alt_1_rounded, label: t.menuJoinUs, badge: null),
+  List<({String icon, String label, int? badge})> _items(AppLocalizations t) => [
+        (icon: AppImages.menuFavorite, label: t.menuFavorites, badge: null),
+        (icon: AppImages.menuNotification, label: t.notificationsTitle, badge: 2),
+        (icon: AppImages.menuMessages, label: t.messagesTitle, badge: 5),
+        (icon: AppImages.menuAddBuilding, label: t.menuAddProperty, badge: null),
+        (icon: AppImages.menuPurchasePackages, label: t.menuPackages, badge: null),
+        (icon: AppImages.menuLatestProjects, label: t.menuLatestProjects, badge: null),
+        (icon: AppImages.menuHelp, label: t.menuHelpCenter, badge: null),
+        (icon: AppImages.menuCallCenter, label: t.menuCustomerService, badge: null),
+        (icon: AppImages.menuJoin, label: t.menuJoinUs, badge: null),
       ];
 
   void _showComingSoon(BuildContext context, String feature) {
@@ -187,7 +190,7 @@ class HomeDrawer extends StatelessWidget {
                     const SizedBox(height: 10),
                   ],
                   _MenuTile(
-                    icon: Icons.logout_rounded,
+                    icon: AppImages.menuLogout,
                     label: t.menuLogout,
                     badgeCount: null,
                     isDestructive: true,
@@ -212,7 +215,7 @@ class _MenuTile extends StatelessWidget {
     this.isDestructive = false,
   });
 
-  final IconData icon;
+  final String icon;
   final String label;
   final int? badgeCount;
   final bool isDestructive;
@@ -231,7 +234,12 @@ class _MenuTile extends StatelessWidget {
           padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
           child: Row(
             children: [
-              Icon(icon, size: 20, color: color),
+              SvgPicture.asset(
+                icon,
+                width: 18,
+                height: 18,
+                colorFilter: ColorFilter.mode(color, BlendMode.srcIn),
+              ),
               const SizedBox(width: 12),
               Text(
                 label,

@@ -1,11 +1,11 @@
 {
-    "name": "eramo",
-    "short_name": "eramo",
+    "name": "امتلك",
+    "short_name": "امتلك",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#ffffff",
+    "theme_color": "#005879",
+    "description": "امتلك - أجر وبيع وعقارك",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

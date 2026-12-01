@@ -101,7 +101,7 @@ class _HomeScreenState extends State<HomeScreen> {
             padding: const EdgeInsets.only(bottom: 24),
             children: [
               const SizedBox(height: 20),
-              Image.asset(AppImages.logo, width: 20, height: 20),
+              Image.asset(AppImages.logo, width: 24, height: 20),
               const SizedBox(height: 10),
               AppHeader(
                 selectedCityId: _selectedCityId,

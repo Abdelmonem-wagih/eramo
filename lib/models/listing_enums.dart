@@ -2,9 +2,6 @@ import 'package:flutter/widgets.dart';
 
 import '../l10n/app_localizations.dart';
 
-/// Whether a listing is for sale or for rent — drives price formatting
-/// ("شهريا"/"month" suffix + tag color) so a card never shows a "للبيع"
-/// (for sale) tag next to a monthly-rent price, or vice versa.
 enum ListingOffer { sale, rent }
 
 extension ListingOfferLabel on ListingOffer {

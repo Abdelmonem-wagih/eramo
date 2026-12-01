@@ -3,12 +3,6 @@ import 'package:flutter/material.dart';
 
 import '../../core/theme/app_colors.dart';
 
-/// A photo placeholder backed by a stable seeded image service.
-///
-/// Every call site passes a fixed `seed`, so the same listing always shows
-/// the same picture. If the device has no network (or the request fails),
-/// [errorWidget] renders a soft gradient + icon instead of a broken-image
-/// glyph, so the feed never looks broken while offline.
 class AppNetworkImage extends StatelessWidget {
   const AppNetworkImage({
     super.key,

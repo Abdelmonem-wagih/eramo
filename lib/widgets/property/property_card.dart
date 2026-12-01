@@ -11,10 +11,6 @@ import '../common/app_network_image.dart';
 import '../common/favorite_button.dart';
 import 'broker_avatar.dart';
 
-/// A single property result card (used for featured / apartments / villas /
-/// duplexes lists). Sale and rent listings are visually distinguished —
-/// the price suffix, the offer tag color and label always agree with each
-/// other, since mixing them up is what makes a feed look broken.
 class PropertyCard extends StatelessWidget {
   const PropertyCard({super.key, required this.listing});
 

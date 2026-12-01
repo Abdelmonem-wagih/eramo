@@ -60,6 +60,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get menuFavorites => 'My favorite properties';
 
   @override
+  String get menuAddProperty => 'Add your property';
+
+  @override
   String get menuPackages => 'Buy packages';
 
   @override

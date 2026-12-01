@@ -215,12 +215,12 @@ class _IconAction extends StatelessWidget {
             alignment: Alignment.center,
             children: [
               if (icon != null)
-                Image.asset(icon!, width: 21, height: 21, color: AppColors.textPrimary)
+                Image.asset(icon!, width: 24, height: 24, color: AppColors.textPrimary)
               else
-                Icon(materialIcon, size: 19, color: AppColors.textPrimary),
+                Icon(materialIcon, size: 24, color: AppColors.textPrimary),
               if (badgeCount != null)
                 Positioned(
-                  bottom:10,
+                  bottom:9,
                   right: 5,
                   child: Container(
                     constraints: const BoxConstraints(minWidth: 12, minHeight: 12),

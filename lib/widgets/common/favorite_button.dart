@@ -2,11 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/theme/app_colors.dart';
 
-/// Circular favorite toggle used on top of card images.
-///
-/// Kept stateful locally (rather than a static heart everywhere) so tapping
-/// it actually reflects back to the user — a card that never responds to a
-/// tap reads as broken once real people start poking at it.
+
 class FavoriteButton extends StatefulWidget {
   const FavoriteButton({super.key, this.initiallySaved = false});
 

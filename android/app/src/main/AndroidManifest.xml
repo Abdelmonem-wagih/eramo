@@ -1,4 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Needed for the app's network images (cached_network_image / picsum.photos)
+         and general networking. The debug build gets this automatically for the
+         Dart VM service, which is why it only shows missing in a release APK. -->
+    <uses-permission android:name="android.permission.INTERNET" />
     <application
         android:label="امتلك"
         android:name="${applicationName}"

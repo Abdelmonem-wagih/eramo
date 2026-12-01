@@ -1,0 +1,70 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Amtalak",
+
+  "notificationsTitle": "Notifications",
+  "messagesTitle": "Messages",
+  "emptyListPlaceholder": "Nothing new for now",
+  "chooseCityTitle": "Choose a city",
+
+  "searchHint": "How can we help you",
+  "searchingForQuery": "Searching for \"{query}\"",
+
+  "navHome": "Development",
+  "navOffers": "Offers",
+  "navMarket": "Market",
+  "navMyProperties": "My Properties",
+
+  "moreTitle": "More",
+  "changeLanguageTitle": "Change language",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "menuFavorites": "My favorite properties",
+  "menuPackages": "Buy packages",
+  "menuLatestProjects": "Latest projects",
+  "menuHelpCenter": "Help center",
+  "menuCustomerService": "Customer service",
+  "menuJoinUs": "Join us",
+  "menuLogout": "Log out",
+  "comingSoonWithFeature": "{feature} — coming soon",
+
+  "viewAllLabel": "View all",
+  "allFilterLabel": "All",
+  "noResultsForFilter": "No results match this filter right now",
+  "featuredBadge": "Featured",
+  "projectBadge": "Project",
+  "byBroker": "By {broker}",
+  "propertiesForSaleCount": "For sale: {count}",
+  "propertiesForRentCount": "For rent: {count}",
+
+  "featuredPropertiesInCity": "Featured properties in {city}",
+  "topProjectsTitle": "Top real estate projects in Egypt",
+  "searchByCityTitle": "Search your property by city",
+  "latestApartmentsTitle": "Latest apartments in Egypt",
+  "latestVillasTitle": "Latest villas in Egypt",
+  "latestDuplexesTitle": "Latest duplexes in Egypt",
+  "topNewsTitle": "Top news",
+
+  "actionAddListing": "Add listing",
+  "actionAllFeatured": "All featured properties",
+  "actionAllProjects": "All projects",
+  "actionAllApartments": "All apartments",
+  "actionAllVillas": "All villas",
+  "actionAllDuplexes": "All duplexes",
+  "actionAllNews": "All news",
+
+  "offerSale": "For sale",
+  "offerRent": "For rent",
+  "propertyTypeApartment": "Apartment",
+  "propertyTypeVilla": "Villa",
+  "propertyTypeDuplex": "Duplex",
+  "propertyTypeStudio": "Studio",
+  "propertyTypePenthouse": "Penthouse",
+
+  "currencySuffix": "EGP",
+  "rentPeriodSuffix": "month",
+  "areaUnit": "sq.m",
+
+  "postedDaysAgo": "{days, plural, zero{Today} one{Yesterday} other{{days} days ago}}"
+}

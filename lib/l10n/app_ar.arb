@@ -1,0 +1,91 @@
+{
+  "@@locale": "ar",
+
+  "appTitle": "املتلك",
+
+  "notificationsTitle": "الإشعارات",
+  "messagesTitle": "الرسائل",
+  "emptyListPlaceholder": "لا يوجد جديد الآن",
+  "chooseCityTitle": "اختر المدينة",
+
+  "searchHint": "كيف يمكننا مساعدتك",
+  "searchingForQuery": "جاري البحث عن \"{query}\"",
+  "@searchingForQuery": {
+    "placeholders": { "query": { "type": "String" } }
+  },
+
+  "navHome": "المطورون",
+  "navOffers": "العروض",
+  "navMarket": "السوق",
+  "navMyProperties": "عقاراتي",
+
+  "moreTitle": "المزيد",
+  "changeLanguageTitle": "تغيير اللغة",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "menuFavorites": "عقاراتي المفضلة",
+  "menuPackages": "شراء باقات",
+  "menuLatestProjects": "أحدث المشاريع",
+  "menuHelpCenter": "مركز المساعدة",
+  "menuCustomerService": "خدمة العملاء",
+  "menuJoinUs": "إنضم إلينا",
+  "menuLogout": "تسجيل الخروج",
+  "comingSoonWithFeature": "{feature} — قريباً",
+  "@comingSoonWithFeature": {
+    "placeholders": { "feature": { "type": "String" } }
+  },
+
+  "viewAllLabel": "مشاهدة الكل",
+  "allFilterLabel": "الكل",
+  "noResultsForFilter": "لا توجد نتائج تطابق هذا الفلتر حالياً",
+  "featuredBadge": "مميز",
+  "projectBadge": "مشروع",
+  "byBroker": "بواسطة {broker}",
+  "@byBroker": {
+    "placeholders": { "broker": { "type": "String" } }
+  },
+  "propertiesForSaleCount": "عقارات للبيع: {count}",
+  "@propertiesForSaleCount": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "propertiesForRentCount": "عقارات للإيجار: {count}",
+  "@propertiesForRentCount": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+
+  "featuredPropertiesInCity": "عقارات مميزة في {city}",
+  "@featuredPropertiesInCity": {
+    "placeholders": { "city": { "type": "String" } }
+  },
+  "topProjectsTitle": "اهم المشاريع العقارية في مصر",
+  "searchByCityTitle": "إبحث عن عقارك بالمدينة",
+  "latestApartmentsTitle": "أحدث الشقق في مصر",
+  "latestVillasTitle": "أحدث الفيلات في مصر",
+  "latestDuplexesTitle": "أحدث الدوبلكس في مصر",
+  "topNewsTitle": "اهم الأخبار",
+
+  "actionAddListing": "إضافة إعلان",
+  "actionAllFeatured": "كل العقارات المميزة",
+  "actionAllProjects": "كل المشاريع",
+  "actionAllApartments": "كل الشقق",
+  "actionAllVillas": "كل الفيلات",
+  "actionAllDuplexes": "كل الدوبلكس",
+  "actionAllNews": "كل الأخبار",
+
+  "offerSale": "للبيع",
+  "offerRent": "للإيجار",
+  "propertyTypeApartment": "شقة سكنية",
+  "propertyTypeVilla": "فيلا",
+  "propertyTypeDuplex": "دوبلكس",
+  "propertyTypeStudio": "استوديو",
+  "propertyTypePenthouse": "بنتهاوس",
+
+  "currencySuffix": "ج.م",
+  "rentPeriodSuffix": "شهريا",
+  "areaUnit": "م²",
+
+  "postedDaysAgo": "{days, plural, zero{اليوم} one{أمس} two{منذ يومين} few{منذ {days} أيام} many{منذ {days} يومًا} other{منذ {days} يوم}}",
+  "@postedDaysAgo": {
+    "placeholders": { "days": { "type": "num" } }
+  }
+}
